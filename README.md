@@ -5,7 +5,7 @@ Projeto desenvolvido para o trabalho guiado de **Programação Orientada a Objet
 ## Requisitos
 
 - Java 17 ou superior
-- Maven 3.9+
+- Maven 3.9+ site:https://maven.apache.org/download.cgi
 
 ## Como executar
 
